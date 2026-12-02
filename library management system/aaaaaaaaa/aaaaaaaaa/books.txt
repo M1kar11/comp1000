@@ -1,0 +1,4 @@
+1,The Hunger Games,Suzanne Collins ,9781407132082,5
+2,Catching Fire,Suzanne Collins ,9781407109367,1
+3,Mockingjay,Suzanne Collins,9781407132105,1
+4,Sunrise on the Reaping,Suzanne Collins,9780702349072,1
