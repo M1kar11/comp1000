@@ -229,7 +229,7 @@ int main()
 		cout << "\n3. Search book";
 		cout << "\n4. Display books";
 		cout << "\n5. Add book";
-		cout << "\n6. Save and Exit";
+		cout << "\n6. Save and Exit\n";
 
 		cin >> choice;
 
